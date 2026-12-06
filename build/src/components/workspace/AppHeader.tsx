@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { ChevronDown } from "lucide-react";
 import { NavItem } from "./NavItem";
 import type { WorkspaceSummary } from "@/lib/types";
 import { useEffect, useState } from "react";
